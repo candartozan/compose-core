@@ -24,4 +24,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "Compose Core"
 include(":app")
- 
+include(":core")
